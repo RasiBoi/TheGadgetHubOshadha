@@ -1,0 +1,101 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace GadgetHubfrontend
+{
+    public class ServiceHelper
+    {
+        public ServiceHelper()
+        {
+        }
+
+        public async Task<SystemUser> LoginAsync(string username, string password)
+        {
+            // Demo implementation with test users
+            return await Task.Run(() =>
+            {
+                var testUsers = new List<SystemUser>
+                {
+                    new SystemUser { UserID = 1, Username = "admin", UserRole = "Admin", DistributorID = null },
+                    new SystemUser { UserID = 2, Username = "customer1", UserRole = "Customer", DistributorID = null },
+                    new SystemUser { UserID = 3, Username = "dist1", UserRole = "Distributor", DistributorID = 1 },
+                    new SystemUser { UserID = 4, Username = "dist2", UserRole = "Distributor", DistributorID = 2 },
+                    new SystemUser { UserID = 5, Username = "dist3", UserRole = "Distributor", DistributorID = 3 }
+                };
+
+                // Simple demo authentication
+                var user = testUsers.FirstOrDefault(u => u.Username.Equals(username, StringComparison.OrdinalIgnoreCase));
+                
+                if (user != null && (password == "password" || password == "123"))
+                {
+                    return user;
+                }
+
+                return null;
+            });
+        }
+
+        public void Dispose()
+        {
+            // Nothing to dispose in demo version
+        }
+    }
+
+    // Local data models to match the service
+    public class SystemUser
+    {
+        public int UserID { get; set; }
+        public string Username { get; set; }
+        public string UserRole { get; set; }
+        public int? DistributorID { get; set; }
+    }
+
+    public class Product
+    {
+        public int ProductID { get; set; }
+        public string ProductName { get; set; }
+        public string Description { get; set; }
+    }
+
+    public class CustomerOrder
+    {
+        public int CustomerOrderID { get; set; }
+        public string CustomerName { get; set; }
+        public string Status { get; set; }
+        public CustomerOrderItem[] Items { get; set; }
+    }
+
+    public class CustomerOrderItem
+    {
+        public int CustomerOrderItemID { get; set; }
+        public int CustomerOrderID { get; set; }
+        public int ProductID { get; set; }
+        public string ProductName { get; set; }
+        public int Quantity { get; set; }
+    }
+
+    public class QuotationRequest
+    {
+        public int RequestID { get; set; }
+        public int CustomerOrderID { get; set; }
+        public string CustomerName { get; set; }
+        public DateTime RequestDate { get; set; }
+        public string Status { get; set; }
+    }
+
+    public class QuotationResponse
+    {
+        public int ResponseID { get; set; }
+        public int RequestID { get; set; }
+        public int DistributorID { get; set; }
+        public string DistributorName { get; set; }
+        public int ProductID { get; set; }
+        public string ProductName { get; set; }
+        public decimal QuotedPrice { get; set; }
+        public int AvailableQuantity { get; set; }
+        public int DeliveryEstimateDays { get; set; }
+        public int RequestedQuantity { get; set; }
+    }
+}

@@ -1,0 +1,661 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\distributordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\distributordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\distributorquotationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\distributorquotationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\quotationviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\quotationviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\quotationrequestdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\quotationrequestdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\quotationcomparisonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\quotationcomparisonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\databasetestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\databasetestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\customernotificationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\customernotificationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\distributorquotationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\distributorquotationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\gadgethubservice.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\gadgethubservice.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\model\\quotationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\model\\quotationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\controller\\gadgethubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\controller\\gadgethubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\controller\\distributorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\controller\\distributorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\model\\quotationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\model\\quotationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\gadgethubservice.asmx||{FB9167C9-D3B8-4EDA-8083-9AF6B6F6DA62}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\gadgethubservice.asmx||{FB9167C9-D3B8-4EDA-8083-9AF6B6F6DA62}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\model\\purchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\model\\purchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\model\\purchaseorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\model\\purchaseorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\model\\customerorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\model\\customerorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\model\\customerorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\model\\customerorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\model\\systemuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\model\\systemuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadjethubbackend\\data\\dataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A988B5C1-48F8-407B-8C03-D235B8453F25}|GadjetHubBackend\\GadjetHubBackend.csproj|solutionrelative:gadjethubbackend\\data\\dataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\distributordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\distributordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\quotationviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\quotationviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\servicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\servicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\gadgethubfrontend\\databasetestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\databasetestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\GadgetHubDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GadgetHubfrontend\\GadgetHubDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\quotationcomparisonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\quotationcomparisonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\quotationrequestdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\quotationrequestdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|c:\\users\\user\\desktop\\heshan\\thegadejethub\\gadgethubfrontend\\customernotificationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A181D56-8A99-4642-9787-8C07086A9A75}|GadgetHubfrontend\\GadgetHubfrontend.csproj|solutionrelative:gadgethubfrontend\\customernotificationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuotationRequestDetailsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationRequestDetailsForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\QuotationRequestDetailsForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationRequestDetailsForm.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\QuotationRequestDetailsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:21:52.366Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuotationComparisonForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationComparisonForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\QuotationComparisonForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationComparisonForm.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\QuotationComparisonForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:21:50.919Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DistributorQuotationForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DistributorQuotationForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\DistributorQuotationForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DistributorQuotationForm.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\DistributorQuotationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:21:49.205Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuotationViewForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationViewForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\QuotationViewForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationViewForm.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\QuotationViewForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:14:57.436Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DistributorDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DistributorDashboard.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\DistributorDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DistributorDashboard.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\DistributorDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:11:23.567Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatabaseTestForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DatabaseTestForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\DatabaseTestForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DatabaseTestForm.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\DatabaseTestForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:21:47.467Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerNotificationForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\CustomerNotificationForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\CustomerNotificationForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\CustomerNotificationForm.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\CustomerNotificationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:21:46.527Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DistributorQuotationForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DistributorQuotationForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\DistributorQuotationForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DistributorQuotationForm.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\DistributorQuotationForm.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowFMCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T17:49:15.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\LoginForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\LoginForm.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:11:25.566Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "QuotationComparisonForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationComparisonForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\QuotationComparisonForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationComparisonForm.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\QuotationComparisonForm.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAEBVwBYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T17:46:47.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "QuotationRequestDetailsForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationRequestDetailsForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\QuotationRequestDetailsForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationRequestDetailsForm.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\QuotationRequestDetailsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T17:48:13.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\CustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\CustomerDashboard.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\CustomerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:11:22.045Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CustomerNotificationForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\CustomerNotificationForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\CustomerNotificationForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\CustomerNotificationForm.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\CustomerNotificationForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:00:11.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DatabaseTestForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DatabaseTestForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\DatabaseTestForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DatabaseTestForm.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\DatabaseTestForm.cs",
+              "ViewState": "AgIAAIMBAAAAAAAAAIBJwIUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:22:36.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "GadgetHubfrontend\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:11:19.6Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ServiceHelper.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\ServiceHelper.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\ServiceHelper.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\ServiceHelper.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\ServiceHelper.cs",
+              "ViewState": "AgIAAGECAAAAAAAAAEBjwGYCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:06:06.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "QuotationViewForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationViewForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\QuotationViewForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\QuotationViewForm.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\QuotationViewForm.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAMBcwHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:03:41.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\LoginForm.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\LoginForm.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\LoginForm.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAIBZwBgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:01:01.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DistributorDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DistributorDashboard.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\DistributorDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\DistributorDashboard.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\DistributorDashboard.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAEBVwGsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:03:19.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CustomerDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\CustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\CustomerDashboard.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\CustomerDashboard.cs",
+              "ViewState": "AgIAAPgBAAAAAAAAAEBVwPwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:02:37.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\AdminDashboard.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\AdminDashboard.cs",
+              "ViewState": "AgIAAMABAAAAAAAAAEBVwMQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:01:41.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GadgetHubService.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\GadgetHubService.asmx.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\GadgetHubService.asmx.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\GadgetHubService.asmx.cs",
+              "RelativeToolTip": "GadjetHubBackend\\GadgetHubService.asmx.cs",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAYwCYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:02:24.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAANwAAAAAAAAAAIBJwN4AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-08-03T13:10:30.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QuotationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\QuotationRequest.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Model\\QuotationRequest.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\QuotationRequest.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Model\\QuotationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:44:53.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GadgetHubDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\GadgetHubDashboard.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\GadgetHubDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\GadgetHubDashboard.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\GadgetHubDashboard.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAwwJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T18:09:15.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GadgetHubController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Controller\\GadgetHubController.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Controller\\GadgetHubController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Controller\\GadgetHubController.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Controller\\GadgetHubController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:00:41.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DistributorController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Controller\\DistributorController.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Controller\\DistributorController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Controller\\DistributorController.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Controller\\DistributorController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowFAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:01:04.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuotationResponse.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\QuotationResponse.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Model\\QuotationResponse.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\QuotationResponse.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Model\\QuotationResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:59:15.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GadgetHubService.asmx",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\GadgetHubService.asmx",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\GadgetHubService.asmx",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\GadgetHubService.asmx",
+              "RelativeToolTip": "GadjetHubBackend\\GadgetHubService.asmx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003504|",
+              "WhenOpened": "2025-07-29T17:56:23.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Web.config",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Web.config",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Web.config",
+              "RelativeToolTip": "GadjetHubBackend\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-29T17:56:02.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\packages.config",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\packages.config",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\packages.config",
+              "RelativeToolTip": "GadjetHubBackend\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-29T17:55:59.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\Program.cs",
+              "RelativeDocumentMoniker": "GadgetHubfrontend\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadgetHubfrontend\\Program.cs",
+              "RelativeToolTip": "GadgetHubfrontend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:29:45.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PurchaseOrder.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\PurchaseOrder.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Model\\PurchaseOrder.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\PurchaseOrder.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Model\\PurchaseOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:59:50.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PurchaseOrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\PurchaseOrderItem.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Model\\PurchaseOrderItem.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\PurchaseOrderItem.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Model\\PurchaseOrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:45:40.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CustomerOrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\CustomerOrderItem.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Model\\CustomerOrderItem.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\CustomerOrderItem.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Model\\CustomerOrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:58:36.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\Product.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:57:50.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SystemUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\SystemUser.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Model\\SystemUser.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\SystemUser.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Model\\SystemUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:43:26.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CustomerOrder.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\CustomerOrder.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Model\\CustomerOrder.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Model\\CustomerOrder.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Model\\CustomerOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:58:55.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DataAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Data\\DataAccessLayer.cs",
+              "RelativeDocumentMoniker": "GadjetHubBackend\\Data\\DataAccessLayer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Heshan\\TheGadejetHub\\GadjetHubBackend\\Data\\DataAccessLayer.cs",
+              "RelativeToolTip": "GadjetHubBackend\\Data\\DataAccessLayer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:53:42.1Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

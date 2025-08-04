@@ -1,0 +1,136 @@
+﻿using System;
+using System.Net.Http;
+using System.Text;
+using System.Threading.Tasks;
+using System.Xml;
+using System.Collections.Generic;
+using System.Xml.Linq;
+
+namespace GadgetHubfrontend
+{
+    public class ServiceHelper
+    {
+        private readonly HttpClient httpClient;
+        private readonly string serviceUrl = "http://localhost/GadjetHubBackend/GadgetHubService.asmx";
+
+        public ServiceHelper()
+        {
+            httpClient = new HttpClient();
+        }
+
+        public async Task<SystemUser> LoginAsync(string username, string password)
+        {
+            try
+            {
+                string soapRequest = $@"<?xml version='1.0' encoding='utf-8'?>
+<soap:Envelope xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' xmlns:soap='http://schemas.xmlsoap.org/soap/envelope/'>
+  <soap:Body>
+    <Login xmlns='http://tempuri.org/'>
+      <username>{username}</username>
+      <password>{password}</password>
+    </Login>
+  </soap:Body>
+</soap:Envelope>";
+
+                var content = new StringContent(soapRequest, Encoding.UTF8, "text/xml");
+                content.Headers.Add("SOAPAction", "http://tempuri.org/Login");
+
+                var response = await httpClient.PostAsync(serviceUrl, content);
+                var responseString = await response.Content.ReadAsStringAsync();
+
+                // Parse the SOAP response
+                var doc = XDocument.Parse(responseString);
+                var ns = XNamespace.Get("http://tempuri.org/");
+                var resultElement = doc.Descendants(ns + "LoginResult").FirstOrDefault();
+
+                if (resultElement != null && !string.IsNullOrEmpty(resultElement.Value))
+                {
+                    // Parse the returned SystemUser object
+                    var userIdElement = resultElement.Element(ns + "UserID");
+                    var usernameElement = resultElement.Element(ns + "Username");
+                    var userRoleElement = resultElement.Element(ns + "UserRole");
+                    var distributorIdElement = resultElement.Element(ns + "DistributorID");
+
+                    if (userIdElement != null && usernameElement != null && userRoleElement != null)
+                    {
+                        return new SystemUser
+                        {
+                            UserID = int.Parse(userIdElement.Value),
+                            Username = usernameElement.Value,
+                            UserRole = userRoleElement.Value,
+                            DistributorID = distributorIdElement != null && !string.IsNullOrEmpty(distributorIdElement.Value) 
+                                ? int.Parse(distributorIdElement.Value) : (int?)null
+                        };
+                    }
+                }
+
+                return null;
+            }
+            catch (Exception)
+            {
+                return null;
+            }
+        }
+
+        public void Dispose()
+        {
+            httpClient?.Dispose();
+        }
+    }
+
+    // Local data models to match the service
+    public class SystemUser
+    {
+        public int UserID { get; set; }
+        public string Username { get; set; }
+        public string UserRole { get; set; }
+        public int? DistributorID { get; set; }
+    }
+
+    public class Product
+    {
+        public int ProductID { get; set; }
+        public string ProductName { get; set; }
+        public string Description { get; set; }
+    }
+
+    public class CustomerOrder
+    {
+        public int CustomerOrderID { get; set; }
+        public string CustomerName { get; set; }
+        public string Status { get; set; }
+        public CustomerOrderItem[] Items { get; set; }
+    }
+
+    public class CustomerOrderItem
+    {
+        public int CustomerOrderItemID { get; set; }
+        public int CustomerOrderID { get; set; }
+        public int ProductID { get; set; }
+        public string ProductName { get; set; }
+        public int Quantity { get; set; }
+    }
+
+    public class QuotationRequest
+    {
+        public int RequestID { get; set; }
+        public int CustomerOrderID { get; set; }
+        public string CustomerName { get; set; }
+        public DateTime RequestDate { get; set; }
+        public string Status { get; set; }
+    }
+
+    public class QuotationResponse
+    {
+        public int ResponseID { get; set; }
+        public int RequestID { get; set; }
+        public int DistributorID { get; set; }
+        public string DistributorName { get; set; }
+        public int ProductID { get; set; }
+        public string ProductName { get; set; }
+        public decimal QuotedPrice { get; set; }
+        public int AvailableQuantity { get; set; }
+        public int DeliveryEstimateDays { get; set; }
+        public int RequestedQuantity { get; set; }
+    }
+}

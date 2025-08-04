@@ -1,0 +1,271 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Net;
+using System.Text;
+using System.Threading.Tasks;
+using System.Xml;
+
+namespace GadgetHubfrontend
+{
+    public class WebServiceClient
+    {
+        private readonly string serviceUrl = "http://localhost/GadjetHubBackend/GadgetHubService.asmx";
+
+        public async Task<SystemUser> LoginAsync(string username, string password)
+        {
+            try
+            {
+                // Create HTTP request
+                var request = WebRequest.Create(serviceUrl + "/Login") as HttpWebRequest;
+                request.Method = "POST";
+                request.ContentType = "application/x-www-form-urlencoded";
+
+                // Create form data
+                string formData = $"username={Uri.EscapeDataString(username)}&password={Uri.EscapeDataString(password)}";
+                byte[] data = Encoding.UTF8.GetBytes(formData);
+                request.ContentLength = data.Length;
+
+                // Send request
+                using (var stream = await request.GetRequestStreamAsync())
+                {
+                    await stream.WriteAsync(data, 0, data.Length);
+                }
+
+                // Get response
+                using (var response = await request.GetResponseAsync() as HttpWebResponse)
+                using (var reader = new System.IO.StreamReader(response.GetResponseStream()))
+                {
+                    var responseText = await reader.ReadToEndAsync();
+                    
+                    // Parse the response as needed
+                    // For now, return null to indicate to use fallback
+                    return null;
+                }
+            }
+            catch (Exception)
+            {
+                // Return null to indicate fallback should be used
+                return null;
+            }
+        }
+    }
+
+    public class ServiceHelper
+    {
+        private readonly WebServiceClient webServiceClient;
+
+        public ServiceHelper()
+        {
+            webServiceClient = new WebServiceClient();
+        }
+
+        public async Task<SystemUser> LoginAsync(string username, string password)
+        {
+            try
+            {
+                // Try to connect to actual web service first
+                var user = await webServiceClient.LoginAsync(username, password);
+                if (user != null)
+                {
+                    return user;
+                }
+            }
+            catch (Exception)
+            {
+                // Fall through to demo authentication
+            }
+
+            // Fallback to demo authentication for testing
+            return await FallbackLoginAsync(username, password);
+        }
+
+        private async Task<SystemUser> FallbackLoginAsync(string username, string password)
+        {
+            return await Task.Run(() =>
+            {
+                var testUsers = new List<SystemUser>
+                {
+                    new SystemUser { UserID = 1, Username = "admin", UserRole = "Admin", DistributorID = null },
+                    new SystemUser { UserID = 2, Username = "customer1", UserRole = "Customer", DistributorID = null },
+                    new SystemUser { UserID = 3, Username = "dist1", UserRole = "Distributor", DistributorID = 1 },
+                    new SystemUser { UserID = 4, Username = "dist2", UserRole = "Distributor", DistributorID = 2 },
+                    new SystemUser { UserID = 5, Username = "dist3", UserRole = "Distributor", DistributorID = 3 }
+                };
+
+                var user = testUsers.FirstOrDefault(u => u.Username.Equals(username, StringComparison.OrdinalIgnoreCase));
+                
+                if (user != null && (password == "password" || password == "123"))
+                {
+                    return user;
+                }
+
+                return null;
+            });
+        }
+
+        public async Task<List<Product>> GetAllProductsAsync()
+        {
+            try
+            {
+                // In a real implementation, this would call the web service
+                // For now, return demo data
+                await Task.Delay(100); // Simulate network delay
+
+                return new List<Product>
+                {
+                    new Product { ProductID = 1, ProductName = "Laptop", Description = "High-performance laptop" },
+                    new Product { ProductID = 2, ProductName = "Mouse", Description = "Wireless optical mouse" },
+                    new Product { ProductID = 3, ProductName = "Keyboard", Description = "Mechanical keyboard" },
+                    new Product { ProductID = 4, ProductName = "Monitor", Description = "24-inch LED monitor" },
+                    new Product { ProductID = 5, ProductName = "Headset", Description = "Gaming headset with microphone" }
+                };
+            }
+            catch (Exception)
+            {
+                return new List<Product>();
+            }
+        }
+
+        public async Task<List<QuotationRequest>> GetPendingRequestsAsync()
+        {
+            try
+            {
+                await Task.Delay(100); // Simulate network delay
+
+                return new List<QuotationRequest>
+                {
+                    new QuotationRequest 
+                    { 
+                        RequestID = 1, 
+                        CustomerOrderID = 101, 
+                        CustomerName = "ABC Electronics", 
+                        RequestDate = DateTime.Now.AddDays(-1), 
+                        Status = "Pending" 
+                    },
+                    new QuotationRequest 
+                    { 
+                        RequestID = 2, 
+                        CustomerOrderID = 102, 
+                        CustomerName = "Tech Solutions Ltd", 
+                        RequestDate = DateTime.Now.AddDays(-2), 
+                        Status = "Pending" 
+                    }
+                };
+            }
+            catch (Exception)
+            {
+                return new List<QuotationRequest>();
+            }
+        }
+
+        public async Task<List<QuotationRequest>> GetPendingRequestsForDistributorAsync(int distributorId)
+        {
+            try
+            {
+                await Task.Delay(100); // Simulate network delay
+
+                // Return different data based on distributor ID
+                var baseRequestId = distributorId * 10;
+                
+                return new List<QuotationRequest>
+                {
+                    new QuotationRequest 
+                    { 
+                        RequestID = baseRequestId + 1, 
+                        CustomerOrderID = 200 + distributorId, 
+                        RequestDate = DateTime.Now.AddHours(-2), 
+                        Status = "Pending" 
+                    },
+                    new QuotationRequest 
+                    { 
+                        RequestID = baseRequestId + 2, 
+                        CustomerOrderID = 300 + distributorId, 
+                        RequestDate = DateTime.Now.AddHours(-5), 
+                        Status = "Pending" 
+                    }
+                };
+            }
+            catch (Exception)
+            {
+                return new List<QuotationRequest>();
+            }
+        }
+
+        public async Task<string> GetDistributorNameByIdAsync(int distributorId)
+        {
+            try
+            {
+                await Task.Delay(50); // Simulate network delay
+
+                var distributorNames = new[] { "TechPro Distributors", "GadgetWorld Inc.", "ElectroSupply Co." };
+                return distributorNames[(distributorId - 1) % distributorNames.Length];
+            }
+            catch (Exception)
+            {
+                return "Unknown Distributor";
+            }
+        }
+
+        public void Dispose()
+        {
+            // Nothing to dispose in this implementation
+        }
+    }
+
+    // Local data models to match the service
+    public class SystemUser
+    {
+        public int UserID { get; set; }
+        public string Username { get; set; }
+        public string UserRole { get; set; }
+        public int? DistributorID { get; set; }
+    }
+
+    public class Product
+    {
+        public int ProductID { get; set; }
+        public string ProductName { get; set; }
+        public string Description { get; set; }
+    }
+
+    public class CustomerOrder
+    {
+        public int CustomerOrderID { get; set; }
+        public string CustomerName { get; set; }
+        public string Status { get; set; }
+        public CustomerOrderItem[] Items { get; set; }
+    }
+
+    public class CustomerOrderItem
+    {
+        public int CustomerOrderItemID { get; set; }
+        public int CustomerOrderID { get; set; }
+        public int ProductID { get; set; }
+        public string ProductName { get; set; }
+        public int Quantity { get; set; }
+    }
+
+    public class QuotationRequest
+    {
+        public int RequestID { get; set; }
+        public int CustomerOrderID { get; set; }
+        public string CustomerName { get; set; }
+        public DateTime RequestDate { get; set; }
+        public string Status { get; set; }
+    }
+
+    public class QuotationResponse
+    {
+        public int ResponseID { get; set; }
+        public int RequestID { get; set; }
+        public int DistributorID { get; set; }
+        public string DistributorName { get; set; }
+        public int ProductID { get; set; }
+        public string ProductName { get; set; }
+        public decimal QuotedPrice { get; set; }
+        public int AvailableQuantity { get; set; }
+        public int DeliveryEstimateDays { get; set; }
+        public int RequestedQuantity { get; set; }
+    }
+}

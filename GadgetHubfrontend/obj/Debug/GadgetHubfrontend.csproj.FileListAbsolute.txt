@@ -1,0 +1,10 @@
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\obj\Debug\GadgetHubfrontend.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\obj\Debug\GadgetHubfrontend.Properties.Resources.resources
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\obj\Debug\GadgetHubfrontend.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\obj\Debug\GadgetHubfrontend.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\bin\Debug\GadgetHubfrontend.exe.config
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\bin\Debug\GadgetHubfrontend.exe
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\bin\Debug\GadgetHubfrontend.pdb
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\obj\Debug\GadgetHubfrontend.exe
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\obj\Debug\GadgetHubfrontend.pdb
+C:\Users\User\Desktop\Heshan\TheGadejetHub\GadgetHubfrontend\obj\Debug\GadgetHubfrontend.exe.config

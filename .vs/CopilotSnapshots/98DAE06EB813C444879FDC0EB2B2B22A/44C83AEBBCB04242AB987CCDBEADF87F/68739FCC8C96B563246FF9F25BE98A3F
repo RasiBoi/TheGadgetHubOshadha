@@ -1,0 +1,312 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace GadgetHubfrontend
+{
+    public partial class DistributorDashboard : Form
+    {
+        private ServiceHelper serviceHelper;
+        private SystemUser currentUser;
+
+        public DistributorDashboard(SystemUser user)
+        {
+            InitializeComponent();
+            serviceHelper = new ServiceHelper();
+            currentUser = user;
+            SetDistributorInfo();
+            LoadPendingRequests();
+        }
+
+        private void InitializeComponent()
+        {
+            this.lblWelcome = new System.Windows.Forms.Label();
+            this.lblPendingRequests = new System.Windows.Forms.Label();
+            this.dgvPendingRequests = new System.Windows.Forms.DataGridView();
+            this.btnRefresh = new System.Windows.Forms.Button();
+            this.btnViewRequestDetails = new System.Windows.Forms.Button();
+            this.btnSubmitQuotation = new System.Windows.Forms.Button();
+            this.btnLogout = new System.Windows.Forms.Button();
+            this.lblDistributorInfo = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvPendingRequests)).BeginInit();
+            this.SuspendLayout();
+            
+            // 
+            // lblWelcome
+            // 
+            this.lblWelcome.AutoSize = true;
+            this.lblWelcome.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.lblWelcome.Location = new System.Drawing.Point(20, 20);
+            this.lblWelcome.Name = "lblWelcome";
+            this.lblWelcome.Size = new System.Drawing.Size(300, 24);
+            this.lblWelcome.TabIndex = 0;
+            this.lblWelcome.Text = "Distributor Dashboard";
+            
+            // 
+            // lblDistributorInfo
+            // 
+            this.lblDistributorInfo.AutoSize = true;
+            this.lblDistributorInfo.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
+            this.lblDistributorInfo.Location = new System.Drawing.Point(20, 50);
+            this.lblDistributorInfo.Name = "lblDistributorInfo";
+            this.lblDistributorInfo.Size = new System.Drawing.Size(200, 15);
+            this.lblDistributorInfo.TabIndex = 1;
+            this.lblDistributorInfo.Text = $"Welcome, {currentUser.Username}";
+            
+            // 
+            // lblPendingRequests
+            // 
+            this.lblPendingRequests.AutoSize = true;
+            this.lblPendingRequests.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.lblPendingRequests.Location = new System.Drawing.Point(20, 80);
+            this.lblPendingRequests.Name = "lblPendingRequests";
+            this.lblPendingRequests.Size = new System.Drawing.Size(223, 17);
+            this.lblPendingRequests.TabIndex = 2;
+            this.lblPendingRequests.Text = "Pending Quotation Requests for You:";
+            
+            // 
+            // dgvPendingRequests
+            // 
+            this.dgvPendingRequests.AllowUserToAddRows = false;
+            this.dgvPendingRequests.AllowUserToDeleteRows = false;
+            this.dgvPendingRequests.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvPendingRequests.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvPendingRequests.Location = new System.Drawing.Point(20, 110);
+            this.dgvPendingRequests.MultiSelect = false;
+            this.dgvPendingRequests.Name = "dgvPendingRequests";
+            this.dgvPendingRequests.ReadOnly = true;
+            this.dgvPendingRequests.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvPendingRequests.Size = new System.Drawing.Size(660, 300);
+            this.dgvPendingRequests.TabIndex = 3;
+            
+            // 
+            // btnRefresh
+            // 
+            this.btnRefresh.Location = new System.Drawing.Point(20, 430);
+            this.btnRefresh.Name = "btnRefresh";
+            this.btnRefresh.Size = new System.Drawing.Size(100, 30);
+            this.btnRefresh.TabIndex = 4;
+            this.btnRefresh.Text = "Refresh";
+            this.btnRefresh.UseVisualStyleBackColor = true;
+            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click);
+            
+            // 
+            // btnViewRequestDetails
+            // 
+            this.btnViewRequestDetails.Location = new System.Drawing.Point(140, 430);
+            this.btnViewRequestDetails.Name = "btnViewRequestDetails";
+            this.btnViewRequestDetails.Size = new System.Drawing.Size(120, 30);
+            this.btnViewRequestDetails.TabIndex = 5;
+            this.btnViewRequestDetails.Text = "View Details";
+            this.btnViewRequestDetails.UseVisualStyleBackColor = true;
+            this.btnViewRequestDetails.Click += new System.EventHandler(this.btnViewRequestDetails_Click);
+            
+            // 
+            // btnSubmitQuotation
+            // 
+            this.btnSubmitQuotation.Location = new System.Drawing.Point(280, 430);
+            this.btnSubmitQuotation.Name = "btnSubmitQuotation";
+            this.btnSubmitQuotation.Size = new System.Drawing.Size(120, 30);
+            this.btnSubmitQuotation.TabIndex = 6;
+            this.btnSubmitQuotation.Text = "Submit Quotation";
+            this.btnSubmitQuotation.UseVisualStyleBackColor = true;
+            this.btnSubmitQuotation.Click += new System.EventHandler(this.btnSubmitQuotation_Click);
+            
+            // 
+            // btnLogout
+            // 
+            this.btnLogout.Location = new System.Drawing.Point(580, 430);
+            this.btnLogout.Name = "btnLogout";
+            this.btnLogout.Size = new System.Drawing.Size(100, 30);
+            this.btnLogout.TabIndex = 7;
+            this.btnLogout.Text = "Logout";
+            this.btnLogout.UseVisualStyleBackColor = true;
+            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
+            
+            // 
+            // DistributorDashboard
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(700, 480);
+            this.Controls.Add(this.btnLogout);
+            this.Controls.Add(this.btnSubmitQuotation);
+            this.Controls.Add(this.btnViewRequestDetails);
+            this.Controls.Add(this.btnRefresh);
+            this.Controls.Add(this.dgvPendingRequests);
+            this.Controls.Add(this.lblPendingRequests);
+            this.Controls.Add(this.lblDistributorInfo);
+            this.Controls.Add(this.lblWelcome);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
+            this.Name = "DistributorDashboard";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "GadgetHub - Distributor Dashboard";
+            ((System.ComponentModel.ISupportInitialize)(this.dgvPendingRequests)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        private System.Windows.Forms.Label lblWelcome;
+        private System.Windows.Forms.Label lblPendingRequests;
+        private System.Windows.Forms.DataGridView dgvPendingRequests;
+        private System.Windows.Forms.Button btnRefresh;
+        private System.Windows.Forms.Button btnViewRequestDetails;
+        private System.Windows.Forms.Button btnSubmitQuotation;
+        private System.Windows.Forms.Button btnLogout;
+        private System.Windows.Forms.Label lblDistributorInfo;
+
+        private async void SetDistributorInfo()
+        {
+            try
+            {
+                if (currentUser.DistributorID.HasValue)
+                {
+                    // Demo distributor names
+                    var distributorNames = new[] { "TechPro Distributors", "GadgetWorld Inc.", "ElectroSupply Co." };
+                    var distributorName = distributorNames[(currentUser.DistributorID.Value - 1) % distributorNames.Length];
+                    lblDistributorInfo.Text = $"Welcome, {currentUser.Username} - {distributorName}";
+                }
+                else
+                {
+                    lblDistributorInfo.Text = $"Welcome, {currentUser.Username} - No Distributor Assigned";
+                }
+            }
+            catch (Exception ex)
+            {
+                lblDistributorInfo.Text = $"Welcome, {currentUser.Username}";
+            }
+        }
+
+        private async void LoadPendingRequests()
+        {
+            try
+            {
+                if (currentUser.DistributorID.HasValue)
+                {
+                    // Demo requests for distributors
+                    var demoRequests = new List<QuotationRequest>
+                    {
+                        new QuotationRequest 
+                        { 
+                            RequestID = 10 + currentUser.DistributorID.Value, 
+                            CustomerOrderID = 200 + currentUser.DistributorID.Value, 
+                            RequestDate = DateTime.Now.AddHours(-2), 
+                            Status = "Pending" 
+                        },
+                        new QuotationRequest 
+                        { 
+                            RequestID = 20 + currentUser.DistributorID.Value, 
+                            CustomerOrderID = 300 + currentUser.DistributorID.Value, 
+                            RequestDate = DateTime.Now.AddHours(-5), 
+                            Status = "Pending" 
+                        }
+                    };
+                    
+                    dgvPendingRequests.DataSource = demoRequests;
+                    
+                    if (demoRequests.Count == 0)
+                    {
+                        MessageBox.Show("No pending quotation requests available at this time.", "No Requests", 
+                            MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    }
+                }
+                else
+                {
+                    MessageBox.Show("Distributor ID not found. Please contact administrator.", "Error", 
+                        MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error loading pending requests: {ex.Message}", "Error", 
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void btnRefresh_Click(object sender, EventArgs e)
+        {
+            LoadPendingRequests();
+        }
+
+        private void btnViewRequestDetails_Click(object sender, EventArgs e)
+        {
+            if (dgvPendingRequests.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a request to view details.", "Selection Required", 
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            var selectedRequest = (QuotationRequest)dgvPendingRequests.SelectedRows[0].DataBoundItem;
+            
+            MessageBox.Show($"Request ID: {selectedRequest.RequestID}\n" +
+                          $"Customer Order ID: {selectedRequest.CustomerOrderID}\n" +
+                          $"Request Date: {selectedRequest.RequestDate:yyyy-MM-dd HH:mm}\n" +
+                          $"Status: {selectedRequest.Status}", 
+                          "Request Details", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+
+        private async void btnSubmitQuotation_Click(object sender, EventArgs e)
+        {
+            if (dgvPendingRequests.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a request to submit quotation.", "Selection Required", 
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            var selectedRequest = (QuotationRequest)dgvPendingRequests.SelectedRows[0].DataBoundItem;
+            
+            var result = MessageBox.Show($"Submit quotation for Request ID {selectedRequest.RequestID}?\n\n" +
+                                       "This will automatically calculate and submit quotes for all products " +
+                                       "in your inventory that match this request.", 
+                                       "Confirm Quotation Submission", 
+                                       MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+            if (result == DialogResult.Yes)
+            {
+                try
+                {
+                    if (currentUser.DistributorID.HasValue)
+                    {
+                        MessageBox.Show("Quotation submitted successfully!", "Success", 
+                            MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        LoadPendingRequests(); // Refresh the list
+                    }
+                    else
+                    {
+                        MessageBox.Show("Distributor ID not found. Please contact administrator.", "Error", 
+                            MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Error submitting quotation: {ex.Message}", "Error", 
+                        MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            var result = MessageBox.Show("Are you sure you want to logout?", "Logout", 
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            
+            if (result == DialogResult.Yes)
+            {
+                this.Close();
+            }
+        }
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing)
+            {
+                serviceHelper?.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+    }
+}

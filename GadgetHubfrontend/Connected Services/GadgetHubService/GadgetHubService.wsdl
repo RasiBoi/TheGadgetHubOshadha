@@ -1,0 +1,631 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://tempuri.org/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="Login">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LoginResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="LoginResult" type="tns:SystemUser" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="SystemUser">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserRole" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="DistributorID" nillable="true" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="TestDatabaseConnection">
+        <s:complexType />
+      </s:element>
+      <s:element name="TestDatabaseConnectionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TestDatabaseConnectionResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllUsers">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetAllUsersResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllUsersResult" type="tns:ArrayOfSystemUser" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfSystemUser">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SystemUser" nillable="true" type="tns:SystemUser" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetAllProducts">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetAllProductsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllProductsResult" type="tns:ArrayOfProduct" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfProduct">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Product" nillable="true" type="tns:Product" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Product">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="ProductID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ProductName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Description" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SubmitCustomerOrder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="order" type="tns:CustomerOrder" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="CustomerOrder">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="CustomerOrderID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="OrderDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="CustomerName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Items" type="tns:ArrayOfCustomerOrderItem" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfCustomerOrderItem">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="CustomerOrderItem" nillable="true" type="tns:CustomerOrderItem" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="CustomerOrderItem">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="ProductID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ProductName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Quantity" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SubmitCustomerOrderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="SubmitCustomerOrderResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GadgetHub_GetPendingRequests">
+        <s:complexType />
+      </s:element>
+      <s:element name="GadgetHub_GetPendingRequestsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GadgetHub_GetPendingRequestsResult" type="tns:ArrayOfQuotationRequest" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfQuotationRequest">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="QuotationRequest" nillable="true" type="tns:QuotationRequest" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="QuotationRequest">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="RequestID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CustomerOrderID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Items" type="tns:ArrayOfCustomerOrderItem" />
+          <s:element minOccurs="0" maxOccurs="1" name="CustomerName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetFinalQuotationsForRequest">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="requestId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetFinalQuotationsForRequestResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetFinalQuotationsForRequestResult" type="tns:ArrayOfQuotationResponse" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfQuotationResponse">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="QuotationResponse" nillable="true" type="tns:QuotationResponse" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="QuotationResponse">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="DistributorID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DistributorName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ProductID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ProductName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="QuotedPrice" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="AvailableQuantity" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DeliveryEstimateDays" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RequestedQuantity" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GadgetHub_ConfirmOrder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="customerOrderId" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="bestQuote" type="tns:QuotationResponse" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GadgetHub_ConfirmOrderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GadgetHub_ConfirmOrderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPendingRequestsForDistributor">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="distributorId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPendingRequestsForDistributorResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPendingRequestsForDistributorResult" type="tns:ArrayOfQuotationRequest" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SubmitDistributorQuotation">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="requestId" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="distributorId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SubmitDistributorQuotationResponse">
+        <s:complexType />
+      </s:element>
+      <s:element name="Customer_GetOrderStatus">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="customerOrderId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Customer_GetOrderStatusResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Customer_GetOrderStatusResult" type="tns:CustomerOrder" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetDistributorNames">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetDistributorNamesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetDistributorNamesResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfString">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="string" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetDistributorNameById">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="distributorId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetDistributorNameByIdResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetDistributorNameByIdResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="LoginSoapIn">
+    <wsdl:part name="parameters" element="tns:Login" />
+  </wsdl:message>
+  <wsdl:message name="LoginSoapOut">
+    <wsdl:part name="parameters" element="tns:LoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="TestDatabaseConnectionSoapIn">
+    <wsdl:part name="parameters" element="tns:TestDatabaseConnection" />
+  </wsdl:message>
+  <wsdl:message name="TestDatabaseConnectionSoapOut">
+    <wsdl:part name="parameters" element="tns:TestDatabaseConnectionResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllUsersSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllUsers" />
+  </wsdl:message>
+  <wsdl:message name="GetAllUsersSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllUsersResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllProductsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllProducts" />
+  </wsdl:message>
+  <wsdl:message name="GetAllProductsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllProductsResponse" />
+  </wsdl:message>
+  <wsdl:message name="SubmitCustomerOrderSoapIn">
+    <wsdl:part name="parameters" element="tns:SubmitCustomerOrder" />
+  </wsdl:message>
+  <wsdl:message name="SubmitCustomerOrderSoapOut">
+    <wsdl:part name="parameters" element="tns:SubmitCustomerOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="GadgetHub_GetPendingRequestsSoapIn">
+    <wsdl:part name="parameters" element="tns:GadgetHub_GetPendingRequests" />
+  </wsdl:message>
+  <wsdl:message name="GadgetHub_GetPendingRequestsSoapOut">
+    <wsdl:part name="parameters" element="tns:GadgetHub_GetPendingRequestsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetFinalQuotationsForRequestSoapIn">
+    <wsdl:part name="parameters" element="tns:GetFinalQuotationsForRequest" />
+  </wsdl:message>
+  <wsdl:message name="GetFinalQuotationsForRequestSoapOut">
+    <wsdl:part name="parameters" element="tns:GetFinalQuotationsForRequestResponse" />
+  </wsdl:message>
+  <wsdl:message name="GadgetHub_ConfirmOrderSoapIn">
+    <wsdl:part name="parameters" element="tns:GadgetHub_ConfirmOrder" />
+  </wsdl:message>
+  <wsdl:message name="GadgetHub_ConfirmOrderSoapOut">
+    <wsdl:part name="parameters" element="tns:GadgetHub_ConfirmOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPendingRequestsForDistributorSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPendingRequestsForDistributor" />
+  </wsdl:message>
+  <wsdl:message name="GetPendingRequestsForDistributorSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPendingRequestsForDistributorResponse" />
+  </wsdl:message>
+  <wsdl:message name="SubmitDistributorQuotationSoapIn">
+    <wsdl:part name="parameters" element="tns:SubmitDistributorQuotation" />
+  </wsdl:message>
+  <wsdl:message name="SubmitDistributorQuotationSoapOut">
+    <wsdl:part name="parameters" element="tns:SubmitDistributorQuotationResponse" />
+  </wsdl:message>
+  <wsdl:message name="Customer_GetOrderStatusSoapIn">
+    <wsdl:part name="parameters" element="tns:Customer_GetOrderStatus" />
+  </wsdl:message>
+  <wsdl:message name="Customer_GetOrderStatusSoapOut">
+    <wsdl:part name="parameters" element="tns:Customer_GetOrderStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetDistributorNamesSoapIn">
+    <wsdl:part name="parameters" element="tns:GetDistributorNames" />
+  </wsdl:message>
+  <wsdl:message name="GetDistributorNamesSoapOut">
+    <wsdl:part name="parameters" element="tns:GetDistributorNamesResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetDistributorNameByIdSoapIn">
+    <wsdl:part name="parameters" element="tns:GetDistributorNameById" />
+  </wsdl:message>
+  <wsdl:message name="GetDistributorNameByIdSoapOut">
+    <wsdl:part name="parameters" element="tns:GetDistributorNameByIdResponse" />
+  </wsdl:message>
+  <wsdl:portType name="GadgetHubServiceSoap">
+    <wsdl:operation name="Login">
+      <wsdl:input message="tns:LoginSoapIn" />
+      <wsdl:output message="tns:LoginSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TestDatabaseConnection">
+      <wsdl:input message="tns:TestDatabaseConnectionSoapIn" />
+      <wsdl:output message="tns:TestDatabaseConnectionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllUsers">
+      <wsdl:input message="tns:GetAllUsersSoapIn" />
+      <wsdl:output message="tns:GetAllUsersSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllProducts">
+      <wsdl:input message="tns:GetAllProductsSoapIn" />
+      <wsdl:output message="tns:GetAllProductsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCustomerOrder">
+      <wsdl:input message="tns:SubmitCustomerOrderSoapIn" />
+      <wsdl:output message="tns:SubmitCustomerOrderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GadgetHub_GetPendingRequests">
+      <wsdl:input message="tns:GadgetHub_GetPendingRequestsSoapIn" />
+      <wsdl:output message="tns:GadgetHub_GetPendingRequestsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetFinalQuotationsForRequest">
+      <wsdl:input message="tns:GetFinalQuotationsForRequestSoapIn" />
+      <wsdl:output message="tns:GetFinalQuotationsForRequestSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GadgetHub_ConfirmOrder">
+      <wsdl:input message="tns:GadgetHub_ConfirmOrderSoapIn" />
+      <wsdl:output message="tns:GadgetHub_ConfirmOrderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPendingRequestsForDistributor">
+      <wsdl:input message="tns:GetPendingRequestsForDistributorSoapIn" />
+      <wsdl:output message="tns:GetPendingRequestsForDistributorSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SubmitDistributorQuotation">
+      <wsdl:input message="tns:SubmitDistributorQuotationSoapIn" />
+      <wsdl:output message="tns:SubmitDistributorQuotationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Customer_GetOrderStatus">
+      <wsdl:input message="tns:Customer_GetOrderStatusSoapIn" />
+      <wsdl:output message="tns:Customer_GetOrderStatusSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDistributorNames">
+      <wsdl:input message="tns:GetDistributorNamesSoapIn" />
+      <wsdl:output message="tns:GetDistributorNamesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDistributorNameById">
+      <wsdl:input message="tns:GetDistributorNameByIdSoapIn" />
+      <wsdl:output message="tns:GetDistributorNameByIdSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="GadgetHubServiceSoap" type="tns:GadgetHubServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Login">
+      <soap:operation soapAction="http://tempuri.org/Login" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TestDatabaseConnection">
+      <soap:operation soapAction="http://tempuri.org/TestDatabaseConnection" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllUsers">
+      <soap:operation soapAction="http://tempuri.org/GetAllUsers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllProducts">
+      <soap:operation soapAction="http://tempuri.org/GetAllProducts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCustomerOrder">
+      <soap:operation soapAction="http://tempuri.org/SubmitCustomerOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GadgetHub_GetPendingRequests">
+      <soap:operation soapAction="http://tempuri.org/GadgetHub_GetPendingRequests" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFinalQuotationsForRequest">
+      <soap:operation soapAction="http://tempuri.org/GetFinalQuotationsForRequest" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GadgetHub_ConfirmOrder">
+      <soap:operation soapAction="http://tempuri.org/GadgetHub_ConfirmOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPendingRequestsForDistributor">
+      <soap:operation soapAction="http://tempuri.org/GetPendingRequestsForDistributor" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitDistributorQuotation">
+      <soap:operation soapAction="http://tempuri.org/SubmitDistributorQuotation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Customer_GetOrderStatus">
+      <soap:operation soapAction="http://tempuri.org/Customer_GetOrderStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDistributorNames">
+      <soap:operation soapAction="http://tempuri.org/GetDistributorNames" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDistributorNameById">
+      <soap:operation soapAction="http://tempuri.org/GetDistributorNameById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="GadgetHubServiceSoap12" type="tns:GadgetHubServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Login">
+      <soap12:operation soapAction="http://tempuri.org/Login" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TestDatabaseConnection">
+      <soap12:operation soapAction="http://tempuri.org/TestDatabaseConnection" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllUsers">
+      <soap12:operation soapAction="http://tempuri.org/GetAllUsers" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllProducts">
+      <soap12:operation soapAction="http://tempuri.org/GetAllProducts" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCustomerOrder">
+      <soap12:operation soapAction="http://tempuri.org/SubmitCustomerOrder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GadgetHub_GetPendingRequests">
+      <soap12:operation soapAction="http://tempuri.org/GadgetHub_GetPendingRequests" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFinalQuotationsForRequest">
+      <soap12:operation soapAction="http://tempuri.org/GetFinalQuotationsForRequest" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GadgetHub_ConfirmOrder">
+      <soap12:operation soapAction="http://tempuri.org/GadgetHub_ConfirmOrder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPendingRequestsForDistributor">
+      <soap12:operation soapAction="http://tempuri.org/GetPendingRequestsForDistributor" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitDistributorQuotation">
+      <soap12:operation soapAction="http://tempuri.org/SubmitDistributorQuotation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Customer_GetOrderStatus">
+      <soap12:operation soapAction="http://tempuri.org/Customer_GetOrderStatus" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDistributorNames">
+      <soap12:operation soapAction="http://tempuri.org/GetDistributorNames" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDistributorNameById">
+      <soap12:operation soapAction="http://tempuri.org/GetDistributorNameById" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="GadgetHubService">
+    <wsdl:port name="GadgetHubServiceSoap" binding="tns:GadgetHubServiceSoap">
+      <soap:address location="http://localhost:44356/GadgetHubService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="GadgetHubServiceSoap12" binding="tns:GadgetHubServiceSoap12">
+      <soap12:address location="http://localhost:44356/GadgetHubService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
